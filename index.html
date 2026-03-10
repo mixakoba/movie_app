@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>Movie Search</h1>
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Enter movie name">
+        <button id="searchBtn">Search</button>
+    </div>
+    <div id="movies" class="movies-grid"></div>
+</div>
+<div id="movieModal" class="modal hidden">
+    <div class="modal-content">
+
+        <span id="closeModal">&times;</span>
+
+        <div id="modalBody"></div>
+    </div>
+</div>
+<script src="scripts.js"></script>
+</body>
+</html>
